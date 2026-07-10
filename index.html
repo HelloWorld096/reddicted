@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Micro-Task Campaign Details</title>
+    <style>
+        :root {
+            --brand-color: #ff4500;
+            --brand-link: #0079d3;
+            --surface-bg: #dae0e6;
+            --surface-card: #ffffff;
+            --text-primary: #1c1c1c;
+            --text-secondary: #787c7e;
+            --ui-border: #ccc;
+            --ui-divider: #edeff1;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--surface-bg);
+            color: var(--text-primary);
+            line-height: 1.5;
+            padding: 32px 16px;
+        }
+
+        .main-card {
+            width: 100%;
+            max-width: 640px;
+            margin: 0 auto;
+            background: var(--surface-card);
+            border: 1px solid var(--ui-border);
+            border-radius: 4px;
+            padding: 24px;
+        }
+
+        header {
+            margin-bottom: 20px;
+        }
+
+        .badge-date {
+            display: inline-block;
+            background-color: rgba(255, 69, 0, 0.08);
+            color: var(--brand-color);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 4px;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        h1 {
+            font-size: 22px;
+            font-weight: 600;
+            color: var(--text-primary);
+            letter-spacing: -0.3px;
+        }
+
+        .summary {
+            font-size: 14.5px;
+            color: #222222;
+            margin-bottom: 24px;
+        }
+
+        h2 {
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--text-secondary);
+            margin-top: 28px;
+            margin-bottom: 12px;
+            padding-bottom: 4px;
+            border-bottom: 1px solid var(--ui-divider);
+        }
+
+        /* Clean Key-Value Stack */
+        .info-stack {
+            display: flex;
+            flex-direction: column;
+            border: 1px solid var(--ui-divider);
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .stack-row {
+            display: flex;
+            background-color: var(--surface-card);
+            padding: 12px 16px;
+            border-bottom: 1px solid var(--ui-divider);
+            font-size: 14px;
+        }
+
+        .stack-row:last-child {
+            border-bottom: none;
+        }
+
+        .stack-label {
+            font-weight: 600;
+            width: 160px;
+            flex-shrink: 0;
+            color: var(--text-primary);
+        }
+
+        .stack-value {
+            color: #4f5e66;
+        }
+
+        /* Structured Process List */
+        .process-flow {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .process-flow li {
+            font-size: 14px;
+            display: flex;
+            gap: 12px;
+            color: #222222;
+        }
+
+        .flow-index {
+            font-weight: 700;
+            color: var(--brand-link);
+            min-width: 16px;
+        }
+
+        /* Engagement Panel */
+        .panel-join {
+            margin-top: 32px;
+            border-left: 4px solid var(--brand-color);
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .panel-join p {
+            font-size: 13.5px;
+            color: #474a4d;
+            margin-bottom: 14px;
+            line-height: 1.4;
+        }
+
+        .link-action {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--brand-color);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 8px 24px;
+            border-radius: 9999px;
+            font-weight: 700;
+            font-size: 13px;
+            transition: opacity 0.1s ease;
+        }
+
+        .link-action:hover {
+            opacity: 0.9;
+        }
+
+        /* Seamless Adaptive Layout Breakpoint */
+        @media (max-width: 640px) {
+            body {
+                padding: 0;
+                background-color: var(--surface-card);
+            }
+
+            .main-card {
+                border: none;
+                border-radius: 0;
+                padding: 16px;
+            }
+
+            .stack-row {
+                flex-direction: column;
+                gap: 4px;
+                padding: 12px;
+            }
+
+            .stack-label {
+                width: 100%;
+            }
+
+            .link-action {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="main-card">
+    <header>
+        <span class="badge-date">Starting July 13, 2026</span>
+        <h1>Micro-Task Campaign Brief</h1>
+    </header>
+
+    <p class="summary">We are coordinating a global team for daily, fast-paced micro-tasks. This campaign is open to participants worldwide who meet the profile criteria and can respond quickly to new assignments.</p>
+
+    <h2>Requirements</h2>
+    <div class="info-stack">
+        <div class="stack-row">
+            <div class="stack-label">Account Reputation</div>
+            <div class="stack-value">Active, established account with a minimum of 200 karma.</div>
+        </div>
+        <div class="stack-row">
+            <div class="stack-label">Responsiveness</div>
+            <div class="stack-value">Ability to monitor notifications closely and respond quickly to new assignments.</div>
+        </div>
+        <div class="stack-row">
+            <div class="stack-label">Communication</div>
+            <div class="stack-value">Active Telegram account for daily coordination and updates.</div>
+        </div>
+    </div>
+
+    <h2>Workflow & Execution</h2>
+    <ul class="process-flow">
+        <li>
+            <span class="flow-index">1.</span>
+            <div>Task links will be distributed through our coordinated channel.</div>
+        </li>
+        <li>
+            <span class="flow-index">2.</span>
+            <div>Open the provided link and complete the requested action (comment or post) within 10 minutes.</div>
+        </li>
+        <li>
+            <span class="flow-index">3.</span>
+            <div>Take a screenshot of your completed work, copy the live URL, and submit them using the designated submission link.</div>
+        </li>
+    </ul>
+
+    <h2>Compensation & Payouts</h2>
+    <div class="info-stack">
+        <div class="stack-row">
+            <div class="stack-label">Comment Tasks</div>
+            <div class="stack-value">$0.20 per verified completion</div>
+        </div>
+        <div class="stack-row">
+            <div class="stack-label">Post Tasks</div>
+            <div class="stack-value">$0.60 per verified completion</div>
+        </div>
+        <div class="stack-row">
+            <div class="stack-label">Verification</div>
+            <div class="stack-value">Earnings are credited after the task has remained live for 12 hours.</div>
+        </div>
+        <div class="stack-row">
+            <div class="stack-label">Minimum Payout</div>
+            <div class="stack-value">$1.00</div>
+        </div>
+        <div class="stack-row">
+            <div class="stack-label">Payment Schedule</div>
+            <div class="stack-value">Processed every Monday.</div>
+        </div>
+        <div class="stack-row">
+            <div class="stack-label">Method</div>
+            <div class="stack-value">Binance (Crypto).</div>
+        </div>
+    </div>
+
+    <div class="panel-join">
+        <p><strong>Ready to join?</strong> Please message us with a link to your profile to verify your account credentials and get added to the active workspace.</p>
+        <a href="https://t.me/whoami244" class="link-action">Connect on Telegram</a>
+    </div>
+</div>
+
+</body>
+</html>
